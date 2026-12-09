@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="mesh.png" alt="Mesh Detect" width="50%" />
-
 # Mesh Detect Recon
 
+<img src="board.jpg" alt="The Mesh Detect board: a Heltec V3 and a XIAO ESP32 on one PCB" width="420" />
+
 ### The OUI SPY firmware for the Mesh Detect board
+
+Every OUI SPY mode and drone Remote ID, on the fleet's mesh and out over Meshtastic LoRa.
+
+**[Web Flasher](https://colonelpanichacks.github.io/mesh-detect-recon/flasher/)** &nbsp;&middot;&nbsp; **[OUI SPY Recon app](https://github.com/colonelpanichacks/oui-spy-recon-app)** &nbsp;&middot;&nbsp; **[The board](https://github.com/colonelpanichacks/mesh-detect)** &nbsp;&middot;&nbsp; **[Get one](https://colonelpanic.tech)**
 
 </div>
 
@@ -12,7 +16,7 @@
 
 ## Flash it
 
-Plug the XIAO into a computer, open the page in Chrome or Edge, and click Connect. No PlatformIO needed.
+Plug the XIAO ESP32-S3 into a computer, open the page in Chrome or Edge, and click Connect. No PlatformIO needed.
 
 **[colonelpanichacks.github.io/mesh-detect-recon/flasher/](https://colonelpanichacks.github.io/mesh-detect-recon/flasher/)**
 
