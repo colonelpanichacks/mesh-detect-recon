@@ -117,7 +117,7 @@ The Recon's port only charges, so the Mesh Detect needs its own power: a battery
 |---|---|
 | No port in the list | Try another cable: charge-only cables show no port. Hold **BOOT** while you plug it in. |
 | The install stopped partway | Hold **BOOT** while you plug it in, then install again with **Erase device** ticked. |
-| Nothing over LoRa | Check the Heltec's serial settings above. `mdetect` should show `"uart":1`. Sending also needs `mdetect lora on`. |
+| Nothing over LoRa | Check the Heltec's serial settings above. `mdetect` should show `"line":1` (the Heltec is there). Sending also needs `mdetect lora on`. |
 | The Recon doesn't link over USB | Unplug the Recon from any computer first, and power the Mesh Detect on its own. `usblink` on the Recon shows the link. |
 
 ---
