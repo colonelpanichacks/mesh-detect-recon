@@ -31,6 +31,11 @@ Plug the XIAO ESP32-S3 into a computer, open the page in Chrome or Edge, and cli
 
 The same page also installs the three [drone-mesh-mapper](https://github.com/colonelpanichacks/drone-mesh-mapper) builds (Standard, Node Remote, Node Home). After the first USB install, Mesh Detect Recon updates over the air from the [OUI SPY Recon app](https://github.com/colonelpanichacks/oui-spy-recon-app).
 
+**Newest build: Dec 24 2026.** On an earlier one? Install it from the flasher, and leave **Erase device** unticked to keep your settings.
+
+- Bluetooth is steadier: the board shows up, pairs and stays linked.
+- LoRa sending works on a quiet mesh. Before, the board waited until the Heltec had said something.
+
 ---
 
 ## What it does
@@ -92,7 +97,7 @@ Type these in the app's **Console**, or over USB.
 
 | Command | What it does |
 |---|---|
-| `mdetect` | Shows the Meshtastic link. `"uart":1` means the Heltec is heard. |
+| `mdetect` | Shows the Meshtastic link. `"line":1` means the Heltec is there, `"uart":1` that it has said something. `"tx"` counts what was sent. |
 | `mdetect lora on` / `off` | Turns sending over LoRa on or off. |
 | `mdetect wifi on` / `off` | Turns Wi-Fi Remote ID on channel 6 on or off. |
 | `mdetect gap <s>` | Sets the gap between two LoRa messages, 5 s or more (15 s by default). |
