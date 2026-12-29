@@ -18,11 +18,11 @@ Four builds:
 | `art/` | The header art, with the MESH DETECT title drawn in the same dot-matrix style as the OUI SPY RECON one; the animals; a Recon render. |
 | `.nojekyll` | Pages serves the folder as is. |
 
-## Parts (build Dec 24 2026)
+## Parts (build Dec 29 2026)
 
 | Offset | File | Bytes | sha256 |
 |---|---|---|---|
 | `0x0` | `bootloader.bin` | 15104 | `1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343` |
 | `0x8000` | `partitions.bin` | 3072 | `1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c` |
 | `0xe000` | `boot_app0.bin` | 8192 | `f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0` |
-| `0x10000` | `meshdetect.bin` | 1797600 | `88a6a4c2031f9a13cd16c2c80a574fe6c7db41462c09f0a9f521cf164fd36714` |
+| `0x10000` | `meshdetect.bin` | 1840768 | `ee04f1afe755595963e1d27f4c51194248aeaa58be51014cf78293073928c857` |

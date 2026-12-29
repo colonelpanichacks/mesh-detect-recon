@@ -31,10 +31,10 @@ Plug the XIAO ESP32-S3 into a computer, open the page in Chrome or Edge, and cli
 
 The same page also installs the three [drone-mesh-mapper](https://github.com/colonelpanichacks/drone-mesh-mapper) builds (Standard, Node Remote, Node Home). After the first USB install, Mesh Detect Recon updates over the air from the [OUI SPY Recon app](https://github.com/colonelpanichacks/oui-spy-recon-app).
 
-**Newest build: Dec 24 2026.** On an earlier one? Install it from the flasher, and leave **Erase device** unticked to keep your settings.
+**Newest build: Dec 29 2026.** On an earlier one? Install it from the flasher, and leave **Erase device** unticked to keep your settings.
 
-- Bluetooth is steadier: the board shows up, pairs and stays linked.
-- LoRa sending works on a quiet mesh. Before, the board waited until the Heltec had said something.
+- Deepwoods: it learns the devices around a quiet place, then says when a new one comes. Start it, watch it and clear what it learned from the app, over USB, Bluetooth or the fleet's mesh.
+- Since Dec 24: steadier Bluetooth, and LoRa sending works on a quiet mesh.
 
 ---
 
