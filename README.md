@@ -31,8 +31,9 @@ Plug the XIAO ESP32-S3 into a computer, open the page in Chrome or Edge, and cli
 
 The same page also installs the three [drone-mesh-mapper](https://github.com/colonelpanichacks/drone-mesh-mapper) builds (Standard, Node Remote, Node Home). After the first USB install, Mesh Detect Recon updates over the air from the [OUI SPY Recon app](https://github.com/colonelpanichacks/oui-spy-recon-app).
 
-**Newest build: Jan 1 2027 15:19.** On an earlier one? Install it from the flasher, and leave **Erase device** unticked to keep your settings.
+**Newest build: Jan 1 2027 19:58.** On an earlier one? Install it from the flasher, and leave **Erase device** unticked to keep your settings.
 
+- A Wi-Fi detector beside the Bluetooth one: your signature list on 2.4 GHz Wi-Fi, devices looking for a network included. Pick it in the app, as the mode of the board.
 - Long signature lists sent over the mesh arrive whole: lost pieces are asked for again. Beeps always end on time, also while the board is busy.
 - Its Bluetooth can be shown, hidden or off: from the app, or from a home OUI SPY Recon, over the mesh. A board set as a remote hides by itself, unless a phone is paired with it; for 3 minutes after it powers up its name shows.
 - One board is one node in the app: its motion sensor no longer shows up as a second one. And the board says whether its wardriving is on, with a switch for it in the app.
